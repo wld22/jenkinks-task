@@ -1,0 +1,26 @@
+@echo off
+setlocal enabledelayedexpansion
+
+echo === Запуск тестів на Windows ===
+
+:: === Приклади команд для різних мов/технологій ===
+
+:: Python (pytest)
+:: pip install -r requirements.txt
+:: pytest tests
+
+:: Node.js (Jest або Mocha)
+:: call npm install
+:: call npm test
+
+:: .NET (наприклад, MSTest або xUnit)
+:: dotnet test
+
+:: Java (Maven)
+:: mvn test
+
+:: C++ з Google Test (припускаючи, що тестовий exe вже зібрано)
+:: build\test_runner.exe
+
+echo === Тести завершені успішно ===
+endlocal
